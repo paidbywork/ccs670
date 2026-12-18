@@ -64,7 +64,3 @@ This is a conceptual successful-path sequence; the final code is authoritative f
 ## Security and data integrity
 
 Password hashing, prepared statements, session regeneration, CSRF checks, role checks, section ownership/enrollment checks, output escaping, MIME/size checks and protected uploads provide a baseline. Database foreign keys and unique constraints independently prevent duplicate enrollment, duplicate final submissions and duplicate grade records. This is not a production security certification.
-
-## Diagram verification before submission
-
-Compare the existing UML images to the actual code. Remove or mark conceptual classes that do not exist as PHP classes. Use generalization for the four controller subclasses, dependencies for helper/service usage, and ERD cardinalities for database relationships. Do not confuse database entities with implemented PHP entity classes. Confirm the use case and activity image links are correctly named.

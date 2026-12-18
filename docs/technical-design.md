@@ -63,4 +63,4 @@ This is a conceptual successful-path sequence; the final code is authoritative f
 
 ## Security and data integrity
 
-Password hashing, prepared statements, session regeneration, CSRF checks, role checks, section ownership/enrollment checks, output escaping, MIME/size checks and protected uploads provide a baseline. Database foreign keys and unique constraints independently prevent duplicate enrollment, duplicate final submissions and duplicate grade records. This is not a production security certification.
+Password hashing, prepared statements, session regeneration, CSRF checks, role checks, section ownership/enrollment checks, output escaping, MIME/size checks and protected uploads provide a baseline. Database foreign keys and unique constraints independently prevent duplicate enrollment, duplicate final submissions and duplicate grade records.

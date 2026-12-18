@@ -283,7 +283,7 @@ The smoke script checks bootstrap, CSRF generation, password hashing, and attemp
 
 ## Screenshots
 
-Capture screenshots from the final running application using fictional demonstration records. Add them to `docs/screenshots/` with the following filenames, then uncomment the corresponding Markdown image entries.
+Capture screenshots from the final running application using fictional demonstration records.
 
 <!--
 ### Login Screen

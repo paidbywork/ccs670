@@ -25,7 +25,7 @@ The project is a functional academic MVP designed to demonstrate object-oriented
 | Program | Master in Information Technology (MIT) |
 | Subject | CCS670 — Object-Oriented Software Development |
 | Institution | Cebu Institute of Technology – University |
-| Year and section | **[Enter official year and section]** |
+| Year and section | 1 |
 | Project type | Individual Capstone Project |
 
 ## Features
@@ -147,8 +147,6 @@ The `users` table represents all three roles; teacher/student role restrictions 
 - [Technical Design Notes](docs/technical-design.md)
 - [Functional Testing Guide](docs/testing-guide.md)
 
-The existing UML images should be checked against the final code before submission. The inline diagrams above summarize the audited implementation.
-
 ## Project Structure
 
 ```text
@@ -174,7 +172,7 @@ ccs670/
 │   └── schema.sql
 ├── docs/
 │   ├── uml/
-│   ├── screenshots/          (add captured images)
+│   ├── screenshots/
 │   ├── technical-design.md
 │   └── testing-guide.md
 └── README.md

@@ -1,7 +1,7 @@
 <?php
 // CLI only: php database/create_admin.php email@example.com "Full Name"
 if(PHP_SAPI!=='cli'){http_response_code(403);exit;}
-require dirname(__DIR__).'/bootstrap/app.php';
+require dirname(__DIR__) . '/classflow/bootstrap/app.php';
 use App\Core\DB;
 $email=strtolower(trim($argv[1]??''));$name=trim($argv[2]??'');
 if(!filter_var($email,FILTER_VALIDATE_EMAIL)||$name===''){fwrite(STDERR,"Usage: php database/create_admin.php email@example.com \"Full Name\"\n");exit(1);}

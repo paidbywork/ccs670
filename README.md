@@ -140,10 +140,16 @@ The `users` table represents all three roles; teacher/student role restrictions 
 
 ### UML and Supporting Documentation
 
-- [Use Case Diagram](docs/uml/classflow-use-case-diagram.png)
-- [Class Diagram](docs/uml/classflow-class-diagram.png)
-- [Sequence Diagram](docs/uml/classflow-sequence-diagram.png)
-- [Activity Diagram](docs/uml/classflow-activity-diagram.png)
+- [Use Case Diagram - Conceptual](docs/uml/classflow-use-case-diagram-conceptual.png)
+- [Use Case Diagram - Implementation](docs/uml/classflow-use-case-diagram-implementation.png)
+- [Class Diagram - Conceptual](docs/uml/classflow-class-diagram-conceptual.png)
+- [Class Diagram - Implementation](docs/uml/classflow-class-diagram-implementation.png)
+- [Sequence Diagram - Conceptual](docs/uml/classflow-sequence-diagram-conceptual.png)
+- [Sequence Diagram - Implementation](docs/uml/classflow-sequence-diagram-implementation.png)
+- [Activity Diagram - Conceptual](docs/uml/classflow-activity-diagram-conceptual.png)
+- [Activity Diagram - Implementation](docs/uml/classflow-activity-diagram-implementation.png)
+- [Entity Relationship Diagram](docs/uml/classflow-erd.png)
+- [System Architecture Diagram](docs/uml/classflow-architecture.png)
 - [Technical Design Notes](docs/technical-design.md)
 - [Functional Testing Guide](docs/testing-guide.md)
 

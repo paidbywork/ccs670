@@ -303,7 +303,7 @@ Capture screenshots from the final running application using fictional demonstra
 ### Student Workspace
 ![Student dashboard](docs/screenshots/10-student-dashboard.png)
 ![Section enrollment](docs/screenshots/11-student-enrollment.png)
-![Assignment submission](docs/screenshots/12-student-submission.png)
+![Assignment submission](docs/screenshots/12-student-assignment-submission.png)
 ![Released feedback](docs/screenshots/13-student-feedback.png)
 -->
 
@@ -328,4 +328,4 @@ Capture screenshots from the final running application using fictional demonstra
 
 ## Project Status
 
-Individual academic capstone MVP. The final demonstration should use the same source revision as the submitted GitHub repository.
+Individual academic capstone MVP. 

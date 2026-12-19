@@ -285,7 +285,6 @@ The smoke script checks bootstrap, CSRF generation, password hashing, and attemp
 
 Capture screenshots from the final running application using fictional demonstration records.
 
-<!--
 ### Login Screen
 ![Login screen](docs/screenshots/01-login.png)
 ### Administrator Dashboard
@@ -305,7 +304,6 @@ Capture screenshots from the final running application using fictional demonstra
 ![Section enrollment](docs/screenshots/11-student-enrollment.png)
 ![Assignment submission](docs/screenshots/12-student-assignment-submission.png)
 ![Released feedback](docs/screenshots/13-student-feedback.png)
--->
 
 ## Known Limitations
 

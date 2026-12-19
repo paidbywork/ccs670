@@ -138,7 +138,7 @@ erDiagram
 
 The `users` table represents all three roles; teacher/student role restrictions are enforced by application logic.
 
-### UML and Supporting Documentation
+### UML and Supporting Documents
 
 - [Use Case Diagram - Conceptual](docs/uml/classflow-use-case-diagram-conceptual.png)
 - [Use Case Diagram - Implementation](docs/uml/classflow-use-case-diagram-implementation.png)

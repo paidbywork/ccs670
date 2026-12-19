@@ -298,12 +298,13 @@ Capture screenshots from the final running application using fictional demonstra
 ### Teacher Workspace
 ![Teacher dashboard](docs/screenshots/06-teacher-dashboard.png)
 ![Teacher section](docs/screenshots/07-teacher-section.png)
-![Submission and grading](docs/screenshots/08-teacher-grading.png)
+![Assignment submission](docs/screenshots/08-teacher-assignment-submission.png)
+![Submission and grading](docs/screenshots/09-teacher-grading.png)
 ### Student Workspace
-![Student dashboard](docs/screenshots/09-student-dashboard.png)
-![Section enrollment](docs/screenshots/10-student-enrollment.png)
-![Assignment submission](docs/screenshots/11-student-submission.png)
-![Released feedback](docs/screenshots/12-student-feedback.png)
+![Student dashboard](docs/screenshots/10-student-dashboard.png)
+![Section enrollment](docs/screenshots/11-student-enrollment.png)
+![Assignment submission](docs/screenshots/12-student-submission.png)
+![Released feedback](docs/screenshots/13-student-feedback.png)
 -->
 
 ## Known Limitations
